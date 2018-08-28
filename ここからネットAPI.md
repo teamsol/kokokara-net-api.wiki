@@ -65,7 +65,6 @@ httpレスポンスコードとは別に、レスポンスのボディー部のs
 |count|Int|本レスポンスに含まれるデータ数|
 |all_count|Int|全てのデータを取得した場合の総レコード数|
 
-
     {
         "status": 200,
         "page" : 1, 
@@ -73,13 +72,13 @@ httpレスポンスコードとは別に、レスポンスのボディー部のs
         "all_page_num" : 23,
         "all_count" : 452,
         "activities" :[
-	       {
-    	　   "aaaaaa":  yyyy,
+          {
+            "aaaaaa":  yyyy,
     　　　　　"bbbbb":  zzzz
           },
           {
-    	    "aaaaaa": yyyy,
-            "bbbbb": zzzz
+            "aaaaaa":  yyyy,
+    　　　　　"bbbbb":  zzzz
           },
         :
         :
