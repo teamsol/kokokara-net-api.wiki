@@ -9,7 +9,7 @@
 |メソッド|GETのみ |
 |レスポンスデータ形式|application/json|
 |文字コード|UTF-8|
-|APIエンドポイント|[https://kokokara-net.jp/api/v1]("")|
+|APIエンドポイント|https\://kokokara-net.jp/api/v1|
 
 ## リクエストデータ
 ### ページ数の指定
