@@ -67,19 +67,19 @@ httpレスポンスコードとは別に、レスポンスのボディー部のs
 
 
     {
-        “status”: 200,
-        “page” : 1, 
-        “per_page” : 20,
-        “all_page_num” : 23,
-        “all_count” : 452,
-        “activities” :[
+        "status": 200,
+        "page" : 1, 
+        "per_page" : 20,
+        "all_page_num" : 23,
+        "all_count" : 452,
+        "activities" :[
 	       {
-    	　    “aaaaaa”:  yyyy,
-    　　　　　“bbbbb”:  zzzz
+    	　   "aaaaaa":  yyyy,
+    　　　　　"bbbbb":  zzzz
           },
           {
-    	      “aaaaaa”: yyyy,
-            “bbbbb”: zzzz
+    	    "aaaaaa": yyyy,
+            "bbbbb": zzzz
           },
         :
         :
